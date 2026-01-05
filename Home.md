@@ -53,6 +53,9 @@ HIDO solves all of these through layered abstraction, intelligent coordination, 
 
 ## Architecture Layers
 
+<img width="2816" height="1536" alt="Gemini_Generated_Image_nt5lsvnt5lsvnt5l" src="https://github.com/user-attachments/assets/d3fbdb65-594f-4c2a-ac8b-9d043fdf5c06" />
+
+
 ### Layer 1: Universal Agent Interface Layer (UAIL)
 
 **Purpose:** Standardized abstraction for heterogeneous agent ecosystems
